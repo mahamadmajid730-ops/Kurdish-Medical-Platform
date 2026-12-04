@@ -1,0 +1,243 @@
+
+<!DOCTYPE html>
+<html lang="ckb" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>زانست بە زمانی کوردی</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f8fc;
+            color: #263445;
+            line-height: 1.8;
+        }
+
+        header {
+            background: linear-gradient(135deg, #123b68, #2475ad);
+            color: white;
+            text-align: center;
+            padding: 45px 20px;
+        }
+
+        header h1 {
+            font-size: 34px;
+            margin-bottom: 10px;
+        }
+
+        nav {
+            background: white;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        nav a {
+            color: #174d7a;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: auto;
+            padding: 30px 20px;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        .welcome {
+            background: white;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+
+        .welcome h2 {
+            color: #174d7a;
+            margin-bottom: 15px;
+        }
+
+        .section-title {
+            color: #174d7a;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .subject-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .subject-card {
+            display: block;
+            background: white;
+            padding: 28px 20px;
+            border-radius: 12px;
+            text-align: center;
+            border-bottom: 4px solid #2475ad;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+            text-decoration: none;
+            color: inherit;
+            transition: transform 0.3s;
+        }
+
+        .subject-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .subject-card h3 {
+            color: #174d7a;
+            margin-bottom: 8px;
+        }
+
+        .subject-card p {
+            color: #64748b;
+        }
+
+        .coming-soon {
+            border-bottom-color: #aab7c4;
+            opacity: 0.8;
+        }
+
+        .glossary-link {
+            display: inline-block;
+            background: #174d7a;
+            color: white;
+            text-decoration: none;
+            padding: 12px 28px;
+            border-radius: 8px;
+            margin-top: 18px;
+            font-weight: bold;
+        }
+
+        .glossary-link:hover {
+            background: #2475ad;
+        }
+
+        footer {
+            background: #123b68;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 26px;
+            }
+
+            nav a {
+                margin: 0 7px;
+            }
+
+            main {
+                padding: 20px 12px;
+            }
+
+            .welcome {
+                padding: 25px 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header id="home">
+        <h1>زانست بە زمانی کوردی</h1>
+        <p>زانست، بە زمانی خۆمان</p>
+    </header>
+
+    <nav>
+        <a href="#home">سەرەتا</a>
+        <a href="#departments">بەشەکان</a>
+        <a href="#about">دەربارەی پڕۆژە</a>
+    </nav>
+
+    <main>
+
+        <section class="welcome">
+            <h2>بەخێربێن بۆ پلاتفۆرمی زانست بە زمانی کوردی</h2>
+            <p>
+                ئامانجمان ئەوەیە زانست و زانیارییە پزیشکییەکان
+                بە زمانی کوردی بەردەست بکەین، بە پاراستنی
+                زاراوە زانستییەکان بە زمانی ئینگلیزی و
+                ڕوونکردنەوەیان بە زمانی کوردی.
+            </p>
+        </section>
+
+        <section id="departments">
+            <h2 class="section-title">بەشە زانستییەکان</h2>
+
+            <div class="subject-container">
+
+                <a href="nursing.html" class="subject-card">
+                    <h3>Nursing</h3>
+                    <p>بەشی پەرستاری</p>
+                </a>
+
+                <div class="subject-card coming-soon">
+                    <h3>Medicine</h3>
+                    <p>بەشی پزیشکی</p>
+                    <p>بەم زووانە...</p>
+                </div>
+
+                <div class="subject-card coming-soon">
+                    <h3>Pharmacy</h3>
+                    <p>بەشی دەرمانسازی</p>
+                    <p>بەم زووانە...</p>
+                </div>
+
+                <div class="subject-card coming-soon">
+                    <h3>Other Health Sciences</h3>
+                    <p>زانستە تەندروستییەکانی تر</p>
+                    <p>بەم زووانە...</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="welcome">
+            <h2>فەرهەنگی زاراوە پزیشکییەکان</h2>
+            <p>
+                بگەڕێ بۆ زاراوە پزیشکییەکان و واتا و
+                ڕوونکردنەوەی کوردییان فێربە.
+            </p>
+
+            <a href="medical-terminology.html" class="glossary-link">
+                چوونە ناو فەرهەنگی زاراوەکان
+            </a>
+        </section>
+
+        <section id="about" class="welcome">
+            <h2>دەربارەی پڕۆژەکە</h2>
+            <p>
+                ئەم پڕۆژەیە هەوڵێکە بۆ نزیککردنەوەی
+                زانستە پزیشکییەکان لە زمانی کوردی،
+                یارمەتیدانی خوێندکاران و بەشداری کردن
+                لە پەرەپێدانی زانیاری زانستی بە زمانی خۆمان.
+            </p>
+            <p><strong>بۆ زمان و نیشتیمان ❤️</strong></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>زانست بە زمانی کوردی | بۆ زمان و نیشتیمان ❤️</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,245 @@
+
+<!DOCTYPE html>
+<html lang="ckb" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>زانست بە زمانی کوردی</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            color: #263445;
+            line-height: 1.8;
+        }
+
+        header {
+            background: #123b5d;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        header h2 {
+            margin: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 65px 20px;
+            background: #e1edf6;
+        }
+
+        .hero h1 {
+            color: #123b5d;
+            font-size: 34px;
+        }
+
+        .hero p {
+            font-size: 18px;
+        }
+
+        .container {
+            width: 85%;
+            max-width: 1100px;
+            margin: 40px auto;
+        }
+
+        .section-title {
+            color: #123b5d;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .search-box {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid #ccd6e0;
+            border-radius: 10px;
+            font-size: 16px;
+            margin-bottom: 25px;
+        }
+
+        .terms {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 22px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+            border-right: 5px solid #2476a5;
+        }
+
+        .card h3 {
+            color: #17618c;
+            direction: ltr;
+            text-align: left;
+        }
+
+        .card p {
+            margin-bottom: 8px;
+        }
+
+        #noResult {
+            text-align: center;
+            color: #b33;
+            display: none;
+        }
+
+        footer {
+            text-align: center;
+            background: #123b5d;
+            color: white;
+            padding: 20px;
+            margin-top: 50px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                justify-content: center;
+                text-align: center;
+            }
+
+            nav {
+                margin-top: 12px;
+            }
+
+            .hero h1 {
+                font-size: 26px;
+            }
+
+            .container {
+                width: 92%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>زانست بە زمانی کوردی</h2>
+
+        <nav>
+            <a href="#home">سەرەتا</a>
+            <a href="#about">دەربارە</a>
+            <a href="#terms">زاراوە پزیشکییەکان</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>زانست بە زمانی خۆمان</h1>
+        <p>
+            پلاتفۆرمێک بۆ فێربوون و بڵاوکردنەوەی زانستی پزیشکی
+            بە زمانی کوردی.
+        </p>
+    </section>
+
+    <section class="container" id="about">
+        <h2 class="section-title">دەربارەی پلاتفۆرمەکە</h2>
+        <p>
+            ئامانجی ئەم پلاتفۆرمە ئاسانکردنی فێربوونی زانستی پزیشکی
+            بە زمانی کوردییە، لەگەڵ پاراستنی زاراوە زانستییەکان بە
+            زمانی ئینگلیزی و ڕوونکردنەوەیان بە کوردی.
+        </p>
+    </section>
+
+    <section class="container" id="terms">
+        <h2 class="section-title">
+            فەرهەنگی زاراوە پزیشکییەکان
+        </h2>
+
+        <input
+            type="text"
+            id="searchInput"
+            class="search-box"
+            placeholder="بگەڕێ بۆ زاراوەی پزیشکی..."
+            oninput="searchTerms()"
+        >
+
+        <div class="terms" id="termsList">
+
+            <div class="card">
+                <h3>Hepatology</h3>
+                <p><strong>Hepat/o:</strong> جەگەر</p>
+                <p><strong>-logy:</strong> زانست یان خوێندن</p>
+                <p>
+                    لقێکە لە زانستی پزیشکی کە تایبەتە بە جەگەر،
+                    نەخۆشییەکانی و کارکردنی.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Cardiology</h3>
+                <p><strong>Cardi/o:</strong> دڵ</p>
+                <p><strong>-logy:</strong> زانست یان خوێندن</p>
+                <p>
+                    لقێکە لە زانستی پزیشکی کە تایبەتە بە دڵ،
+                    کارکردن و نەخۆشییەکانی.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Neurology</h3>
+                <p><strong>Neur/o:</strong> دەمارەکان</p>
+                <p><strong>-logy:</strong> زانست یان خوێندن</p>
+                <p>
+                    لقێکە لە زانستی پزیشکی کە تایبەتە بە سیستەمی
+                    دەمار و نەخۆشییەکانی.
+                </p>
+            </div>
+
+        </div>
+
+        <p id="noResult">هیچ زاراوەیەک نەدۆزرایەوە.</p>
+    </section>
+
+    <footer>
+        زانست بە زمانی خۆمان ❤️
+    </footer>
+
+    <script>
+        function searchTerms() {
+            let input = document.getElementById("searchInput")
+                .value.toLowerCase();
+
+            let cards = document.querySelectorAll(".card");
+            let found = 0;
+
+            cards.forEach(function(card) {
+                let text = card.innerText.toLowerCase();
+
+                if (text.includes(input)) {
+                    card.style.display = "block";
+                    found++;
+                } else {
+                    card.style.display = "none";
+                }
+            });
+
+            document.getElementById("noResult").style.display =
+                found === 0 ? "block" : "none";
+        }
+    </script>
+
+</body>
+</html>

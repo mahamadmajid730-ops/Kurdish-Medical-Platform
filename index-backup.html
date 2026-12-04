@@ -1,0 +1,161 @@
+<style>
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        background: #f5f8fc;
+        color: #243247;
+        line-height: 1.8;
+    }
+
+    header {
+        background: #123b56;
+        color: white;
+        padding: 22px 8%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    header h2 {
+        font-size: 23px;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 0 10px;
+    }
+
+    .hero {
+        text-align: center;
+        padding: 75px 20px;
+        background: #e5f1f7;
+    }
+
+    .hero h1 {
+        color: #123b56;
+        font-size: 38px;
+        margin-bottom: 15px;
+    }
+
+    .hero p {
+        max-width: 650px;
+        margin: auto;
+        font-size: 18px;
+    }
+
+    .section {
+        padding: 45px 8%;
+        text-align: center;
+    }
+
+    .section h2 {
+        color: #123b56;
+        margin-bottom: 25px;
+    }
+
+    .card {
+        background: white;
+        padding: 25px;
+        border-radius: 14px;
+        max-width: 700px;
+        margin: 15px auto;
+        box-shadow: 0 3px 15px #00000010;
+        text-align: right;
+    }
+
+    .card h3 {
+        color: #16749a;
+        margin-bottom: 10px;
+    }
+
+    footer {
+        background: #123b56;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        margin-top: 30px;
+    }
+
+    @media (max-width: 600px) {
+        header {
+            justify-content: center;
+            text-align: center;
+        }
+
+        nav a {
+            display: inline-block;
+            margin: 5px;
+        }
+
+        .hero h1 {
+            font-size: 27px;
+        }
+
+        .hero p {
+            font-size: 16px;
+        }
+
+        .section {
+            padding: 30px 15px;
+        }
+    }
+</style>
+
+<header>
+    <h2>زانست بە زمانی کوردی</h2>
+
+    <nav>
+        <a href="#">سەرەتا</a>
+        <a href="#about">دەربارەی پڕۆژە</a>
+        <a href="#terms">زاراوە پزیشکییەکان</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>زانست بە زمانی خۆمان</h1>
+
+    <p>
+        پلاتفۆرمێک بۆ فێربوون، گەشەپێدان و
+        بڵاوکردنەوەی زانیارییە پزیشکییەکان بە زمانی کوردی.
+    </p>
+</section>
+
+<section class="section" id="about">
+    <h2>دەربارەی پڕۆژەکە</h2>
+
+    <div class="card">
+        <p>
+            ئامانجی ئەم پڕۆژەیە ئاسانکردنی فێربوونی زانستە
+            پزیشکییەکان بە زمانی کوردییە، لەگەڵ پاراستنی
+            زاراوە و ناوە زانستییە ئینگلیزییەکان.
+        </p>
+    </div>
+</section>
+
+<section class="section" id="terms">
+    <h2>زاراوە پزیشکییەکان</h2>
+
+    <div class="card">
+        <h3>Hepatology</h3>
+        <p><strong>Hepato-:</strong> پەیوەندیدار بە جگەر.</p>
+        <p><strong>-logy:</strong> زانست یان لێکۆڵینەوە.</p>
+        <p>
+            <strong>واتا:</strong>
+            لقێک لە زانستی پزیشکی کە تایبەتە بە جگەر
+            و نەخۆشییەکانی.
+        </p>
+    </div>
+
+</section>
+
+<footer>
+    <p>زانست بۆ هەمووان، بە زمانی خۆمان ❤️</p>
+</footer>
