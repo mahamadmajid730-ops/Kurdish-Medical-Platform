@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="ckb" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diseases | زانست بە زمانی کوردی</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            color: #263445;
+        }
+
+        header {
+            background: #1769aa;
+            color: white;
+            text-align: center;
+            padding: 28px 15px;
+        }
+
+        header h1 {
+            margin: 0 0 10px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .disease-list {
+            background: white;
+            border-radius: 12px;
+            padding: 10px 22px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+        }
+
+        .disease-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 15px;
+            padding: 20px 5px;
+            border-bottom: 1px solid #e5eaf0;
+            text-decoration: none;
+            color: #263445;
+        }
+
+        .disease-item:last-child {
+            border-bottom: none;
+        }
+
+        .disease-item:hover {
+            background: #f4f8fc;
+        }
+
+        .disease-name {
+            font-weight: bold;
+            color: #1769aa;
+            font-size: 17px;
+        }
+
+        .disease-translation {
+            color: #687789;
+            margin-top: 6px;
+        }
+
+        .back {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 10px 20px;
+            background: #1769aa;
+            color: white;
+            text-decoration: none;
+            border-radius: 7px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Diseases</h1>
+        <p>نەخۆشییەکان</p>
+    </header>
+
+    <main class="container">
+
+        <div class="disease-list">
+
+            <a href="heart-attack.html" class="disease-item">
+                <div>
+                    <div class="disease-name">Heart Attack</div>
+                    <div class="disease-translation">جەڵتەی دڵ</div>
+                </div>
+                <span>←</span>
+            </a>
+
+            <a href="cancer.html" class="disease-item">
+                <div>
+                    <div class="disease-name">Cancer</div>
+                    <div class="disease-translation">شێرپەنجە</div>
+                </div>
+                <span>←</span>
+            </a>
+
+            <a href="diabetes.html" class="disease-item">
+                <div>
+                    <div class="disease-name">Diabetes Mellitus</div>
+                    <div class="disease-translation">شەکرە</div>
+                </div>
+                <span>←</span>
+            </a>
+
+            <a href="hypertension.html" class="disease-item">
+                <div>
+                    <div class="disease-name">Hypertension</div>
+                    <div class="disease-translation">پەستانی خوێنی بەرز</div>
+                </div>
+                <span>←</span>
+            </a>
+
+        </div>
+
+        <a href="index.html" class="back">گەڕانەوە بۆ پەڕەی سەرەکی</a>
+
+    </main>
+
+</body>
+</html>
